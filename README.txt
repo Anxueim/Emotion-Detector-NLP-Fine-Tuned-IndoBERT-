@@ -106,6 +106,7 @@ EMOTION DETECTION WORKFLOW
                       v
             Model Updated for Better Accuracy
 ───────────────────────────────────────────────
-
+untuk folder model bisa kunjungi drive dibawh
+https://drive.google.com/drive/folders/1zO1cQDUFDJkMHfqVh0pT7dr-zM8zfL1D?usp=drive_link
 
 
